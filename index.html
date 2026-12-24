@@ -30,6 +30,7 @@
         <li><a href="#about" class="nav-link" onclick="showSection('about')">About</a></li>
         <li><a href="#skills" class="nav-link" onclick="showSection('skills')">Skills</a></li>
         <li><a href="#projects" class="nav-link" onclick="showSection('projects')">Projects</a></li>
+                <li><a href="#certifications" class="nav-link" onclick="showSection('projects')">Certifications</a></li>
         <li><a href="#contact" class="nav-link" onclick="showSection('contact')">Contact</a></li>
       </ul>
     </div>
@@ -40,40 +41,44 @@
       <a href="#about" onclick="showSection('about')">About</a>
       <a href="#skills" onclick="showSection('skills')">Skills</a>
       <a href="#projects" onclick="showSection('projects')">Projects</a>
+      <a href="#certifications" onclick="showSection('projects')">Projects</a>
       <a href="#contact" onclick="showSection('contact')">Contact</a>
     </div>
   </nav>
 
   <!-- Hero -->
-  <section id="hero" class="bg-light">
-    <div class="container">
-      <div class="row align-items-center gy-4">
-        <div class="col-md-6">
-          <h2 class="animated-heading">
-            <span>Hello</span>
-            <span>Everyone!</span>
-          </h2>
-          <h4>I am Deepa Paneru</h4>
-          <p class="mt-3">
-            A Computer Engineering Student.<br>
-            Passionate about web development, problem solving, AI and data science.
-          </p>
-          <div class="hero-btns mt-3">
-            <button class="btn btn-primary" onclick="scrollToSection('projects')">
-              View My Works <i class="fa-solid fa-arrow-right"></i>
-            </button>
-            <button class="btn btn-primary" onclick="window.open('CV.pdf')">
-              Download CV <i class="fa-solid fa-file-pdf"></i>
-            </button>
-          </div>
-          <p class="mt-3">Welcome to my portfolio! Let's explore my work together!</p>
-        </div>
-        <div class="col-md-6 home-photo">
-          <img src="images/ps.jpeg" alt="Profile Picture" class="img-fluid">
-        </div>
+<section id="hero" class="bg-light">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      
+      <!-- Left Column: Text & Button -->
+      <div class="col-md-6">
+        <h2 class="animated-heading">
+          <span>Hello</span>
+          <span>Everyone!</span>
+        </h2>
+
+        <h4>I am Deepa Paneru</h4>
+        <p class="mt-3">
+          A Computer Engineering Student.<br>
+          Passionate about web development, problem solving, Research, AI and data science.
+        </p>
+
+        <button class="btn btn-primary" onclick="window.open('CV.pdf')">
+          View CV <i class="fa-solid fa-file-pdf"></i>
+        </button>
+
+
       </div>
+
+      <!-- Right Column: Photo -->
+      <div class="col-md-6 home-photo text-md-end text-center">
+        <img src="images/ps.jpeg" alt="Profile Picture" class="img-fluid">
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- About -->
   <section id="about" class="bg-light">
@@ -81,27 +86,34 @@
       <h2 class="text-center my-3">About Me</h2>
       <p>
         I'm Deepa Paneru, a dedicated Computer Engineering student at National Academy of Science and Technology (NAST)
-        under Pokhara University with a passion for software development, AI, data science and web technologies.
-        I love solving complex problems and creating efficient solutions through coding.
-      </p>
+        under Pokhara University with a passion for software development, AI/ML, data science and web technologies.
+        I love solving complex problems and creating efficient solutions through coding.Recently I have gone Starup 
+organized by Farwest Incubation Center    at Kailali Multiple Campus   </p>
+
       <div class="row align-items-center gy-4 mt-3">
         <div class="col-md-6">
           <h3 class="text-center my-3">My Educational Journey</h3>
           <ul class="edu-list">
-            <li>
-              <h5>Secondary Education</h5>
-              <p>2011–2021 &mdash; Shree Janata Rastriya Secondary School, Dhangadhi-13 Kailali Gaun</p>
-            </li>
-            <li>
-              <h5>Higher Secondary Education</h5>
-              <p>2021–2023 &mdash; NAST Secondary School, Uttarbehadi-04 Dhangadhi, Kailali</p>
-            </li>
+
             <li>
               <h5>Undergraduate Education</h5>
               <p>2023–Present &mdash; National Academy of Science and Technology (NAST) under Pokhara University, Dhangadhi, Kailali</p>
             </li>
+
+           
+            <li>
+              <h5>High School Education</h5>
+              <p>2021–2023 &mdash; NAST Secondary School, Uttarbehadi-04 Dhangadhi, Kailali</p>
+            </li>
+
+             <li>
+              <h5>Secondary Education</h5>
+              <p>2011–2021 &mdash; Shree Janata Rastriya Secondary School, Dhangadhi-13 Kailali Gaun</p>
+            </li>
+            
           </ul>
         </div>
+
         <div class="col-md-6">
           <div class="about-img">
             <img src="images/profile.jpg" class="img-fluid about-img" alt="Profile Picture">
@@ -149,6 +161,7 @@
             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>VS Code</h5><span class="skill-percent">60%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="60%" style="width:0%"></div></div></div>
             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Git & GitHub</h5><span class="skill-percent">50%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="50%" style="width:0%"></div></div></div>
             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Figma</h5><span class="skill-percent">60%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="60%" style="width:0%"></div></div></div>
+             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Canva</h5><span class="skill-percent">70%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="70%" style="width:0%"></div></div></div>
           </div>
         </div>
 
@@ -161,7 +174,9 @@
             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Leadership</h5><span class="skill-percent">40%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="40%" style="width:0%"></div></div></div>
             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Creativity</h5><span class="skill-percent">40%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="40%" style="width:0%"></div></div></div>
             <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Problem Solving</h5><span class="skill-percent">50%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="50%" style="width:0%"></div></div></div>
-          </div>
+          <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Startup</h5><span class="skill-percent">50%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="50%" style="width:0%"></div></div></div>
+           <div class="mb-3"><div class="d-flex justify-content-between mb-1"><h5>Research</h5><span class="skill-percent">50%</span></div><div class="progress" style="height:12px"><div class="progress-bar bg-primary" data-width="50%" style="width:0%"></div></div></div>
+        </div>
         </div>
 
       </div>
@@ -187,19 +202,7 @@
           </div>
         </div>
 
-        <div class="col-md-5 col-12">
-          <div class="project-card border border-black bg-white shadow">
-            <img src="images/port.jpeg" class="project-img" alt="Portfolio Website">
-            <div class="p-3">
-              <h3 class="text-center mb-2">Portfolio Website</h3>
-              <p>A personal portfolio website to showcase my skills, projects, and experience using HTML, Bootstrap CSS, and JavaScript.</p>
-              <div class="d-flex flex-wrap gap-2 justify-content-center">
-                <button class="btn btn-primary" onclick="window.open('https://deepapaneru.com.np/portfolio')">Live Demo <i class="fas fa-external-link-alt"></i></button>
-                <button class="btn btn-primary" onclick="window.open('https://github.com/Deepa1-web/portfolio')">GitHub Repo <i class="fab fa-github"></i></button>
-              </div>
-            </div>
-          </div>
-        </div>
+    
 
         <div class="col-md-5 col-12">
           <div class="project-card border border-black bg-white shadow">
@@ -230,16 +233,46 @@
 
         <div class="col-md-5 col-12">
           <div class="project-card border border-black bg-white shadow">
-            <img src="images/book.jpeg" class="project-img" alt="Booksagar">
+            <img src="images/ssp.jpeg" class="project-img" alt="SSP">
             <div class="p-3">
-              <h3 class="text-center mb-2">Booksagar</h3>
-              <p>A demo of an online book reading platform. It helps literature lovers find their favorite books freely.</p>
+              <h3 class="text-center mb-2">Smart Study Planner</h3>
+              <p>A online study PLanning platform .Add notes,weekly plan,see progress and get notifications</p>
               <div class="text-center">
-                <button class="btn btn-secondary" disabled>Under Development</button>
+                <button class="btn btn-primary" onclick="window.open('https://smartstudyplan.pythonanywhere.com')">Live demo</button>
               </div>
             </div>
           </div>
         </div>
+
+          <div class="col-md-5 col-12">
+          <div class="project-card border border-black bg-white shadow">
+            <img src="images/ds.jpeg" class="project-img" alt="SSP">
+            <div class="p-3">
+              <h3 class="text-center mb-2">Daksha Sewa</h3>
+              <p>A service provider in Dhangadhi for households.Provide parttime jobs for women,students and the free time people.</p>
+              <div class="text-center">
+                <button class="btn btn-secondary" disabled>Live Demo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!--SwasthyaAI-->
+      <div class="col-md-5 col-12">
+          <div class="project-card border border-black bg-white shadow">
+            <img src="images/ds.jpeg" class="project-img" alt="SSP">
+            <div class="p-3">
+              <h3 class="text-center mb-2">SwasthyaAI Research</h3>
+              <p>A nologin,free and bilingual(English/Neplai) web platform for medical image screening across multiple diseases.
+ </p>
+              <div class="text-center">
+                <button class="btn btn-secondary" disabled>Github Repo</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
 
       </div>
     </div>
@@ -280,56 +313,72 @@
             <h2 class="my-3 text-center px-3">PU Scholarship Letter</h2>
           </div>
         </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="canva">
+            <h2 class="my-3 text-center px-3">Canva</h2>
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="codefest">
+            <h2 class="my-3 text-center px-3">Codefest  Participation</h2>
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="codefest">
+            <h2 class="my-3 text-center px-3">Codefest Organizer</h2>
+
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="datacamp">
+            <h2 class="my-3 text-center px-3">Datacamp</h2>
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="startup">
+            <h2 class="my-3 text-center px-3">FW Startup </h2>
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="mobile app">
+            <h2 class="my-3 text-center px-3">Mobile App</h2>
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate/" class="cert-img" alt="datascience">
+            <h2 class="my-3 text-center px-3">Datascience and AI</h2>
+          </div>
+        </div>
+
+          <div class="col-md-5 col-12">
+          <div class="cert-card border border-black bg-white shadow">
+            <img src="images/certificate" class="cert-img" alt='intern'>
+            <h2 class="my-3 text-center px-3">Internship</h2>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- Contact -->
-  <section id="contact" class="bg-light">
-    <div class="container">
-      <h1 class="text-center mb-4"><b>Get In Touch</b></h1>
-      <div class="row gy-4 justify-content-center">
-
-        <div class="col-md-4 col-12">
-          <div class="border border-black p-4 bg-white shadow h-100">
-            <h4 class="mb-3 text-center">Contact Me</h4>
-            <div class="contact-info">
-              <p><i class="fas fa-phone mx-2"></i> Phone<br>+977-9763277344</p>
-              <p><i class="fas fa-envelope mx-2"></i> Email<br>deepapaneru220@gmail.com</p>
-              <p><i class="fas fa-map-marker-alt mx-2"></i> Location<br>Dhangadhi, Kailali, Nepal</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-12">
-          <div class="border border-black p-4 bg-white shadow">
-            <form id="contactForm">
-              <h4 class="mb-4">Have a query? Feel free to tell me.</h4>
-              <div class="mb-3">
-                <input type="text" class="form-control" placeholder="Name" required>
-              </div>
-              <div class="mb-3">
-                <input type="email" class="form-control" placeholder="Email" required>
-              </div>
-              <div class="mb-3">
-                <input type="text" class="form-control" placeholder="Phone Number" required>
-              </div>
-              <div class="mb-3">
-                <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
-              </div>
-              <div id="contactMessage" class="alert alert-success d-none text-center mb-3"></div>
-              <div class="text-center">
-                <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
-              </div>
-            </form>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
+  
 
   <!-- Footer -->
+   <section id="contact">
   <footer>
     <div class="footer-link shadow bg-white py-3 border-top border-danger">
       <h4 class="text-center">Connect Via</h4>
@@ -343,6 +392,7 @@
         <li><a href="https://facebook.com/uniquedeepa12"><i class="link fab fa-facebook fa-lg"></i></a></li>
       </ul>
     </div>
+    </section>
     <div class="footer-bottom border-top border-black shadow bg-white">
       <div class="row justify-content-between">
         <div class="col-auto"><p class="mb-0 p-2">© 2025 Deepa Paneru. All rights reserved.</p></div>
