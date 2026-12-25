@@ -22,21 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 3. Fullscreen certificate images
-  const certImgs = document.querySelectorAll('.cert-img');
-  certImgs.forEach(img => {
-    img.addEventListener('click', async () => {
-      try {
-        if (!document.fullscreenElement) {
-          await img.requestFullscreen();
-        } else {
-          await document.exitFullscreen();
-        }
-      } catch (err) {
-        console.warn('Fullscreen error:', err.message);
-      }
-    });
-  });
+ 
 
   // 4. Skill bar animation on scroll
   const skillsSection = document.querySelector('#skills');
